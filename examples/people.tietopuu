@@ -1,5 +1,10 @@
 tietopuu 1
 
-people[]  name    age  active  city
-  'Mira'  29   true    'Oslo'
-  'Jon'   34   false   'Bergen'
+people  dict[]
+  @
+    name       str    'Mira'
+    age        int    29
+    interests  str[]  'research' 'maps'
+    address    dict
+      city     str    'Oslo'
+      postal   str    '0150'
