@@ -1,0 +1,5 @@
+tietopuu 1
+
+people[]  name    age  active  city
+  'Mira'  29   true    'Oslo'
+  'Jon'   34   false   'Bergen'
